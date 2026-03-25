@@ -1,29 +1,9 @@
 -e .
-# ── Core Data Science ──────────────────────────────────────────────────────
-numpy
+streamlit>=1.30.0
 pandas
-matplotlib
-seaborn
-
-# ── Machine Learning ────────────────────────────────────────────────────────
+numpy
 scikit-learn==1.5.2
 joblib
-
-# ── Hyperparameter Optimization ─────────────────────────────────────────────
-optuna
-
-# ── Experiment Tracking & Model Registry ────────────────────────────────────
+altair<5
 mlflow
-
-# ── API Serving ──────────────────────────────────────────────────────────────
-pydantic
-requests
-
-# ── Web UI ───────────────────────────────────────────────────────────────────
-streamlit>=1.4.1
-
-# ── Jupyter ──────────────────────────────────────────────────────────────────
-jupyter
-ipywidgets
-
-altair==5.2.0
+optuna
